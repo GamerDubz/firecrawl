@@ -97,5 +97,5 @@ jobs:
 
       - name: Check dependencies
         run: |
-          cargo deny --locked check
+          cargo deny --locked --workspace check
           cargo deny --locked --manifest-path ../../local/Cargo.toml check advisories licenses sources
